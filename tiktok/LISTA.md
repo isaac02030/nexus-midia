@@ -136,3 +136,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/app5-comunidades.mp4
 - IA: não
 - Legenda: Seu grupo desistiu no terceiro dia? Aqui tem gente cumprindo o mesmo que você. nexusnew.lol #comunidade #habitos #rotina
+
+## 23. app6-30-dias.mp4 (item 25 da fila)
+- Saiu no Instagram: 19/12 18:58
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/app6-30-dias.mp4
+- IA: não
+- Legenda: Nunca termina o que começa? Um dia de cada vez, até os 30. Qual seria o seu primeiro dia? nexusnew.lol #habitos #disciplina #metas
