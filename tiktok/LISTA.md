@@ -130,3 +130,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/app4-grande-irmao.mp4
 - IA: não
 - Legenda: Prova amanhã e você pensa em pular o inglês? Pergunte ao Grande Irmão. nexusnew.lol #estudos #ingles #habitos
+
+## 22. app5-comunidades.mp4 (item 24 da fila)
+- Saiu no Instagram: 19/12 12:58
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/app5-comunidades.mp4
+- IA: não
+- Legenda: Seu grupo desistiu no terceiro dia? Aqui tem gente cumprindo o mesmo que você. nexusnew.lol #comunidade #habitos #rotina
