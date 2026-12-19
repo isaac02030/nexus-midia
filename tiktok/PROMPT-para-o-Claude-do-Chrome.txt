@@ -1,0 +1,20 @@
+Oi, Claude. Sou o Isaac. Me ajuda a colocar no TikTok os vídeos do meu app, o Nexus, aqui no meu Chrome.
+
+O QUE EU TENHO
+- Uma pasta "videos-tiktok" nos meus Downloads, com 21 vídeos numerados de 01 a 21 (já saíram no Instagram).
+- O arquivo "legendas.txt", na mesma pasta. Para cada número ele traz o nome do arquivo, se o vídeo usa IA (SIM ou não) e a legenda exata. Vou colar o conteúdo dele aqui quando você pedir.
+
+COMO FAZER, UM VÍDEO DE CADA VEZ, NA ORDEM 01, 02, 03...
+1. Abra tiktok.com/tiktokstudio/upload (eu já estou logado).
+2. Me peça para escolher o arquivo. Eu mesmo clico e escolho o vídeo (você não abre a janela de arquivos).
+3. Cole a legenda daquele número, exatamente como está no legendas.txt. Não mude nenhuma palavra.
+4. Se o vídeo for "IA: SIM", ligue a opção de conteúdo gerado por IA (fica em "Mostrar mais" ou "Mais opções").
+5. Deixe a privacidade em "Só eu", a não ser que eu diga outra coisa.
+6. Não publique sozinho. Me mostre um resumo (número, legenda, IA ligada ou não, privacidade, data se for agendar) e espere eu escrever "sim" para aquele vídeo.
+7. Se eu pedir para agendar, use o agendamento do próprio TikTok, com no máximo 2 vídeos por dia, às 13h e às 19h de Lisboa.
+
+REGRAS
+- Não responda comentários, não mande mensagens, não siga ninguém e não mexa nas configurações da conta.
+- Não troque a legenda. Não escreva "link na bio", "grátis" ou "beta".
+- Se aparecer erro, captcha ou pedido de senha, pare e me avise.
+- No final, me dê a lista de quais números foram publicados ou agendados, com a data. Eu levo essa lista para a Eco.
