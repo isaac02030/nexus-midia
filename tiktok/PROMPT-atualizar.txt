@@ -1,0 +1,13 @@
+Oi, Claude. Sou o Isaac. Atualize o TikTok do Nexus.
+
+1. Abra esta lista: https://github.com/isaac02030/nexus-midia/blob/ccr-4205d7c9-1hfq87/tiktok/LISTA.md
+2. Abra o meu perfil no TikTok Studio (tiktok.com/tiktokstudio/content) e veja quais vídeos da lista ainda não estão lá (compare pela legenda).
+3. Para cada um que falta, em ordem de número:
+   a. Clique no link "Baixar" dele (o vídeo vai para os meus Downloads).
+   b. Abra tiktok.com/tiktokstudio/upload e me peça para escolher o arquivo (eu mesmo escolho).
+   c. Cole a legenda exatamente como está na lista. Não mude nenhuma palavra.
+   d. Se "IA: SIM", ligue o selo de conteúdo gerado por IA (em "Mostrar mais").
+   e. Me mostre um resumo (número, legenda, IA, privacidade) e só publique depois que eu escrever "sim".
+4. No máximo 2 vídeos por dia. Se faltarem mais, pergunte se eu quero agendar (13h e 19h de Lisboa).
+
+Regras: não responda comentários, não mande mensagens, não mexa nas configurações da conta, não escreva "link na bio", "grátis" ou "beta". Se aparecer erro, captcha ou pedido de senha, pare e me avise.

@@ -1,0 +1,132 @@
+# Vídeos do Nexus para o TikTok
+
+Lista atualizada sozinha pela Eco: cada vídeo que sai no Instagram entra aqui no fim, com número novo.
+O 01 ao 21 também estão no pacote videos-tiktok.zip.
+
+Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não estão no perfil. Use a legenda exata. Se IA = SIM, ligue o selo de conteúdo gerado por IA.
+
+## 01. historia2-gemini.mp4 (item 12 da fila)
+- Saiu no Instagram: 08/12 00:02
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/historia2-gemini.mp4
+- IA: SIM
+- Legenda: Sem companhia fica fácil parar. Aqui seu combinado não fica sozinho. nexusnew.lol #estudos #ingles #habitos
+
+## 02. irmao_chuva.mp4 (item 1 da fila)
+- Saiu no Instagram: 08/12 21:07
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/irmao_chuva.mp4
+- IA: não
+- Legenda: Qual é a sua desculpa de chuva? Comenta que o urso responde. nexusnew.lol #disciplina #corrida #habitos
+
+## 03. livre.mp4 (item 2 da fila)
+- Saiu no Instagram: 09/12 14:44
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/livre.mp4
+- IA: não
+- Legenda: Você combinou 3 dias? Então são 3 dias. O resto é seu. nexusnew.lol #treino #rotina #habitos
+
+## 04. tour-gemini.mp4 (item 15 da fila)
+- Saiu no Instagram: 09/12 21:45
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/tour-gemini.mp4
+- IA: SIM
+- Legenda: Como funciona o Nexus, da conta nova ao registro do dia. Qual seria o seu mínimo? nexusnew.lol #habitos #rotina #disciplina
+
+## 05. contrato.mp4 (item 3 da fila)
+- Saiu no Instagram: 10/12 14:45
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/contrato.mp4
+- IA: não
+- Legenda: Qual seria o seu mínimo? Escreve aqui. nexusnew.lol #leitura #disciplina #habitos
+
+## 06. irmao_segunda.mp4 (item 4 da fila)
+- Saiu no Instagram: 10/12 21:44
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/irmao_segunda.mp4
+- IA: não
+- Legenda: Quantas segundas você já prometeu? nexusnew.lol #disciplina #estudos #habitos
+
+## 07. comunidade.mp4 (item 5 da fila)
+- Saiu no Instagram: 11/12 14:45
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/comunidade.mp4
+- IA: não
+- Legenda: Grupo onde entra quem cumpre. Qual seria o seu? nexusnew.lol #leitura #estudos #comunidade
+
+## 08. rival.mp4 (item 6 da fila)
+- Saiu no Instagram: 11/12 21:45
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/rival.mp4
+- IA: não
+- Legenda: Marca quem você desafiaria. nexusnew.lol #desafio #disciplina #habitos
+
+## 09. missoes.mp4 (item 7 da fila)
+- Saiu no Instagram: 12/12 14:44
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/missoes.mp4
+- IA: não
+- Legenda: Quais seriam as suas 3? nexusnew.lol #rotina #estudos #treino
+
+## 10. falhou.mp4 (item 8 da fila)
+- Saiu no Instagram: 12/12 21:45
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/falhou.mp4
+- IA: não
+- Legenda: Faltou ontem? Acende o hoje. nexusnew.lol #habitos #disciplina #rotina
+
+## 11. irmao.mp4 (item 9 da fila)
+- Saiu no Instagram: 13/12 14:45
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/irmao.mp4
+- IA: não
+- Legenda: Qual desculpa você mandaria pro urso? nexusnew.lol #disciplina #estudos #habitos
+
+## 12. duo.mp4 (item 10 da fila)
+- Saiu no Instagram: 13/12 21:44
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/duo.mp4
+- IA: não
+- Legenda: Seu parceiro parou? Você não precisa parar junto. nexusnew.lol #treino #duo #habitos
+
+## 13. historia1_completa.mp4 (item 11 da fila)
+- Saiu no Instagram: 14/12 14:45
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/historia1_completa.mp4
+- IA: SIM
+- Legenda: Sem companhia fica fácil parar. Aqui seu combinado não fica sozinho. nexusnew.lol #academia #treino #habitos
+
+## 14. historia3-chuva.mp4 (item 13 da fila)
+- Saiu no Instagram: 14/12 21:44
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/historia3-chuva.mp4
+- IA: SIM
+- Legenda: Choveu? Seu combinado já tem plano B. Qual seria o seu? nexusnew.lol #corrida #treino #habitos
+
+## 15. historia4-grupo.mp4 (item 16 da fila)
+- Saiu no Instagram: 15/12 14:45
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/historia4-grupo.mp4
+- IA: SIM
+- Legenda: A turma parou. Você não precisa parar. Qual seria o seu grupo? nexusnew.lol #estudos #comunidade #habitos
+
+## 16. historia5-comunidade.mp4 (item 17 da fila)
+- Saiu no Instagram: 15/12 21:45
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/historia5-comunidade.mp4
+- IA: SIM
+- Legenda: O grupo só falava. Aqui tem quem corre. Qual seria a sua comunidade? nexusnew.lol #corrida #comunidade #habitos
+
+## 17. historia6-duo.mp4 (item 18 da fila)
+- Saiu no Instagram: 16/12 14:44
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/historia6-duo.mp4
+- IA: SIM
+- Legenda: Sozinho a gente adia. Em dupla, a gente lê. Com quem você faria um Duo? nexusnew.lol #leitura #habitos #amizade
+
+## 18. app1-contrato.mp4 (item 20 da fila)
+- Saiu no Instagram: 17/12 14:45
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/app1-contrato.mp4
+- IA: não
+- Legenda: Todo janeiro você promete e em fevereiro esquece? No Nexus a promessa fica escrita: o porquê e o mínimo de cada dia. nexusnew.lol #habitos #metas #anonovo
+
+## 19. app2-dias.mp4 (item 21 da fila)
+- Saiu no Instagram: 17/12 21:44
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/app2-dias.mp4
+- IA: não
+- Legenda: Fim de semana não dá? Tudo bem. Você escolhe os dias e a hora do lembrete. Quais seriam os seus? nexusnew.lol #rotina #habitos #organizacao
+
+## 20. app3-registro.mp4 (item 22 da fila)
+- Saiu no Instagram: 18/12 14:45
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/app3-registro.mp4
+- IA: não
+- Legenda: Dia corrido e você fez só o mínimo? Conta. Um toque e o dia fica registrado. nexusnew.lol #habitos #disciplina #rotina
+
+## 21. app4-grande-irmao.mp4 (item 23 da fila)
+- Saiu no Instagram: 18/12 18:59
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/app4-grande-irmao.mp4
+- IA: não
+- Legenda: Prova amanhã e você pensa em pular o inglês? Pergunte ao Grande Irmão. nexusnew.lol #estudos #ingles #habitos
