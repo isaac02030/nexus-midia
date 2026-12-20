@@ -148,3 +148,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/natal_lista.mp4
 - IA: não
 - Legenda: Qual presente você daria pra você mesmo este ano? nexusnew.lol #natal #habitos #metas
+
+## 25. natal-dez-minutos.mp4 (item 30 da fila)
+- Saiu no Instagram: 20/12 18:58
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/natal-dez-minutos.mp4
+- IA: SIM
+- Legenda: Só dez minutos. Qual seria o seu? nexusnew.lol #natal #violao #habitos
