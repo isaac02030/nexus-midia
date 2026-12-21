@@ -154,3 +154,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/natal-dez-minutos.mp4
 - IA: SIM
 - Legenda: Só dez minutos. Qual seria o seu? nexusnew.lol #natal #violao #habitos
+
+## 26. chuva-treino-na-sala.mp4 (item 31 da fila)
+- Saiu no Instagram: 21/12 12:58
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/chuva-treino-na-sala.mp4
+- IA: SIM
+- Legenda: Choveu? Seu plano B já está no contrato. Qual seria o seu? nexusnew.lol #treino #chuva #habitos
