@@ -172,3 +172,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/prova-amanha.mp4
 - IA: SIM
 - Legenda: Semana de prova? Dez minutos de inglês ainda cabem. Qual seria o seu mínimo? nexusnew.lol #estudos #ingles #habitos
+
+## 29. a-dupla.mp4 (item 35 da fila)
+- Saiu no Instagram: 22/12 18:58
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/a-dupla.mp4
+- IA: SIM
+- Legenda: Seu amigo já leu hoje. E você? Com quem você faria um Duo? nexusnew.lol #leitura #duo #habitos
