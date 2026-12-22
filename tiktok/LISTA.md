@@ -166,3 +166,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/uma-pagina.mp4
 - IA: SIM
 - Legenda: Cansou? Uma página já conta. Qual seria o seu mínimo? nexusnew.lol #leitura #habitos #rotina
+
+## 28. prova-amanha.mp4 (item 34 da fila)
+- Saiu no Instagram: 22/12 12:58
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/prova-amanha.mp4
+- IA: SIM
+- Legenda: Semana de prova? Dez minutos de inglês ainda cabem. Qual seria o seu mínimo? nexusnew.lol #estudos #ingles #habitos
