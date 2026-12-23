@@ -178,3 +178,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/a-dupla.mp4
 - IA: SIM
 - Legenda: Seu amigo já leu hoje. E você? Com quem você faria um Duo? nexusnew.lol #leitura #duo #habitos
+
+## 30. natal_livre.mp4 (item 27 da fila)
+- Saiu no Instagram: 23/12 12:56
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/natal_livre.mp4
+- IA: não
+- Legenda: Natal fora do contrato? Pode. Quais seriam os seus dias? nexusnew.lol #natal #rotina #habitos
