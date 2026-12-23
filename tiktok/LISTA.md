@@ -184,3 +184,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/natal_livre.mp4
 - IA: não
 - Legenda: Natal fora do contrato? Pode. Quais seriam os seus dias? nexusnew.lol #natal #rotina #habitos
+
+## 31. me-critica.mp4 (item 36 da fila)
+- Saiu no Instagram: 23/12 19:04
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/me-critica.mp4
+- IA: SIM
+- Legenda: Testa e me conta o que achou. No app, em Ajustes, toca em Mandar uma opinião. Pode ser sincero. nexusnew.lol #habitos #disciplina #rotina
