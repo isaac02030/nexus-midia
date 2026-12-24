@@ -190,3 +190,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/me-critica.mp4
 - IA: SIM
 - Legenda: Testa e me conta o que achou. No app, em Ajustes, toca em Mandar uma opinião. Pode ser sincero. nexusnew.lol #habitos #disciplina #rotina
+
+## 32. vespera-de-natal.mp4 (item 37 da fila)
+- Saiu no Instagram: 24/12 12:58
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/vespera-de-natal.mp4
+- IA: SIM
+- Legenda: Ceia hoje? Cinco páginas antes. Qual seria o seu mínimo no Natal? nexusnew.lol #natal #leitura #habitos
