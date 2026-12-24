@@ -196,3 +196,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/vespera-de-natal.mp4
 - IA: SIM
 - Legenda: Ceia hoje? Cinco páginas antes. Qual seria o seu mínimo no Natal? nexusnew.lol #natal #leitura #habitos
+
+## 33. dia-livre.mp4 (item 38 da fila)
+- Saiu no Instagram: 24/12 18:58
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/dia-livre.mp4
+- IA: SIM
+- Legenda: Domingo de descanso também está no contrato. Qual seria o seu dia livre? nexusnew.lol #treino #descanso #habitos
