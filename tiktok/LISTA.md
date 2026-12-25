@@ -208,3 +208,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/rival-irmas.mp4
 - IA: SIM
 - Legenda: Empatou? Amanhã tem revanche. Quem você desafiaria? nexusnew.lol #desafio #treino #habitos
+
+## 35. faltou-ontem.mp4 (item 40 da fila)
+- Saiu no Instagram: 25/12 18:58
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/faltou-ontem.mp4
+- IA: SIM
+- Legenda: Faltou ontem? Ontem passou. Hoje ainda dá. Qual seria o seu mínimo de hoje? nexusnew.lol #habitos #violao #rotina
