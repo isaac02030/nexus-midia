@@ -202,3 +202,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/dia-livre.mp4
 - IA: SIM
 - Legenda: Domingo de descanso também está no contrato. Qual seria o seu dia livre? nexusnew.lol #treino #descanso #habitos
+
+## 34. rival-irmas.mp4 (item 39 da fila)
+- Saiu no Instagram: 25/12 12:59
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/rival-irmas.mp4
+- IA: SIM
+- Legenda: Empatou? Amanhã tem revanche. Quem você desafiaria? nexusnew.lol #desafio #treino #habitos
