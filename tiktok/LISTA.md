@@ -214,3 +214,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/faltou-ontem.mp4
 - IA: SIM
 - Legenda: Faltou ontem? Ontem passou. Hoje ainda dá. Qual seria o seu mínimo de hoje? nexusnew.lol #habitos #violao #rotina
+
+## 36. o-porque.mp4 (item 41 da fila)
+- Saiu no Instagram: 26/12 12:59
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/o-porque.mp4
+- IA: SIM
+- Legenda: Quase desistiu? Lembra do seu porquê. Qual é o seu? nexusnew.lol #habitos #caminhada #familia
