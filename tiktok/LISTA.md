@@ -226,3 +226,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/o-contrato.mp4
 - IA: SIM
 - Legenda: Promessa some. Contrato fica. O que você escreveria no seu? nexusnew.lol #habitos #metas #disciplina
+
+## 38. historia13-noir.mp4 (item 19 da fila)
+- Saiu no Instagram: 27/12 12:56
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/historia13-noir.mp4
+- IA: SIM
+- Legenda: Caso encerrado: a promessa de Ano Novo some quando é grande demais. Qual seria a sua pequena? nexusnew.lol #anonovo #metas #habitos
