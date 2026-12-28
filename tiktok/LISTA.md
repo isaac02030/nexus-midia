@@ -244,3 +244,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/ano_pequena.mp4
 - IA: não
 - Legenda: Qual seria a sua promessa pequena pra 2027? nexusnew.lol #anonovo #metas #habitos
+
+## 41. longe-mas-junto.mp4 (item 44 da fila)
+- Saiu no Instagram: 28/12 18:58
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/longe-mas-junto.mp4
+- IA: SIM
+- Legenda: Seu amigo mora longe? No Duo, cada um cumpre e os dois veem. Com quem você faria um Duo? nexusnew.lol #duo #estudos #habitos
