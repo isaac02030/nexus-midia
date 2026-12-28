@@ -238,3 +238,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/na-mala.mp4
 - IA: SIM
 - Legenda: Vai viajar no fim de ano? O mínimo vai na mala. Qual seria o seu? nexusnew.lol #viagem #leitura #habitos
+
+## 40. ano_pequena.mp4 (item 28 da fila)
+- Saiu no Instagram: 28/12 12:59
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/ano_pequena.mp4
+- IA: não
+- Legenda: Qual seria a sua promessa pequena pra 2027? nexusnew.lol #anonovo #metas #habitos
