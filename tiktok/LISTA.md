@@ -256,3 +256,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/o-dia-apagado.mp4
 - IA: SIM
 - Legenda: Um dia não deu. A trilha continua no dia seguinte. Faça os seus 30 dias: nexusnew.lol
+
+## 43. quinze-minutos.mp4 (item 46 da fila)
+- Saiu no Instagram: 29/12 18:59
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/quinze-minutos.mp4
+- IA: SIM
+- Legenda: Uma hora não cabe hoje? Combine só quinze minutos. Qual seria o seu mínimo? nexusnew.lol
