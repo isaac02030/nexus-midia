@@ -250,3 +250,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/longe-mas-junto.mp4
 - IA: SIM
 - Legenda: Seu amigo mora longe? No Duo, cada um cumpre e os dois veem. Com quem você faria um Duo? nexusnew.lol #duo #estudos #habitos
+
+## 42. o-dia-apagado.mp4 (item 45 da fila)
+- Saiu no Instagram: 29/12 12:58
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/o-dia-apagado.mp4
+- IA: SIM
+- Legenda: Um dia não deu. A trilha continua no dia seguinte. Faça os seus 30 dias: nexusnew.lol
