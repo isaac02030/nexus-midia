@@ -274,3 +274,9 @@ Para o Claude do Chrome: poste no TikTok, em ordem, os números que ainda não e
 - Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/dia-perfeito.mp4
 - IA: SIM
 - Legenda: O dia perfeito não vem. O que você combinou para hoje? nexusnew.lol
+
+## 46. ano_dia1.mp4 (item 29 da fila)
+- Saiu no Instagram: 31/12 12:58
+- Baixar: https://github.com/isaac02030/nexus-midia/raw/ccr-4205d7c9-1hfq87/ano_dia1.mp4
+- IA: não
+- Legenda: Seu dia 1 pode ser 1º de janeiro. Qual seria a sua missão? nexusnew.lol #anonovo #metas #habitos
